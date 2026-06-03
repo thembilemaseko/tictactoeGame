@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="scoreboard" aria-label="Game scoreboard">
+      <div>
+        <span class="label">Player X</span>
+        <strong id="scoreX">0</strong>
+      </div>
+      <div>
+        <span class="label">Draws</span>
+        <strong id="scoreDraw">0</strong>
+      </div>
+      <div>
+        <span class="label">Player O</span>
+        <strong id="scoreO">0</strong>
+      </div>
+    </section>
+
+    <section class="game-panel" aria-label="Tic tac toe game">
+      <div class="game-top">
+        <div>
+          <p class="eyebrow">Classic 3 x 3</p>
+          <h1>Tic Tac Toe</h1>
+        </div>
+        <button class="icon-button" id="resetScores" type="button" aria-label="Reset scores" title="Reset scores">
+          &#8635;
+        </button>
+      </div>
+
+      <p class="status" id="status" aria-live="polite">Player X, choose a square.</p>
+
+      <div class="board" id="board" role="grid" aria-label="Tic tac toe board">
+        <button class="cell" type="button" role="gridcell" aria-label="Square 1"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 2"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 3"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 4"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 5"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 6"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 7"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 8"></button>
+        <button class="cell" type="button" role="gridcell" aria-label="Square 9"></button>
+      </div>
+
+      <div class="actions">
+        <button class="primary-button" id="newRound" type="button">New round</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <footer>
+    <p>
+        Coded by <a href="https://github.com/thembilemaseko">Thembile Maseko</a>and is open sourced on <a href="">Github</a>and hosted on <a href="">Netlify</a>
+    </p>
+  </footer>
+</body>
+</html>
